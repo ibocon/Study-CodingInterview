@@ -286,3 +286,8 @@ __pycache__/
 *.btm.cs
 *.odx.cs
 *.xsd.cs
+
+# Garden.Harness checkout 링크 경로 (symlink이므로 끝 슬래시 없이 쓴다)
+/lib/Garden.Harness
+# Claude Code 개인 설정
+.claude/settings.local.json
